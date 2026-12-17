@@ -67,16 +67,13 @@ h1 {
   font-weight: 700;
 }
 
-.subtitle {
-  margin-top: 8px;
-  color: var(--muted);
-  font-size: 1.1rem;
+.intro {
+  margin-top: 16px;
+  font-size: 1.15rem;
 }
 
-.tagline {
-  margin-top: 4px;
-  color: var(--muted);
-  font-size: 0.95rem;
+.contact {
+  margin-top: 16px;
 }
 
 /* Secciones */
@@ -136,33 +133,6 @@ a:hover {
   h1 {
     font-size: 1.9rem;
   }
-}
-
-/* Estilo para los enlaces del encabezado */
-.header-links {
-  display: flex;
-  gap: 12px;
-  margin-top: 8px;
-}
-
-.header-links img {
-  width: 20px;
-  height: 20px;
-  opacity: 0.7;
-  transition: opacity 0.2s ease;
-}
-
-.header-links img:hover {
-  opacity: 1;
-}
-
-#profile p {
-  margin-bottom: 1.2rem;
-  max-width: 720px;
-}
-
-#profile p:first-of-type {
-  font-size: 1.05rem;
 }
 
 #experience p {
@@ -254,24 +224,6 @@ a:hover {
   margin-left: 6px;
   color: var(--muted);
   font-size: 0.9rem;
-}
-
-.contact-list {
-  list-style: none;
-  padding-left: 0;
-  margin-top: 1rem;
-}
-
-.contact-list li {
-  font-size: 0.95rem;
-  color: var(--muted);
-  margin-bottom: 0.4rem;
-}
-
-.contact-list span {
-  font-weight: 500;
-  color: var(--text);
-  margin-right: 6px;
 }
 
 .lang a.active {
