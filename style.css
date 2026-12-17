@@ -73,6 +73,12 @@ h1 {
   font-size: 1.1rem;
 }
 
+.tagline {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 /* Secciones */
 section {
   margin-bottom: 40px;
@@ -266,10 +272,6 @@ a:hover {
   font-weight: 500;
   color: var(--text);
   margin-right: 6px;
-}
-
-#why p {
-  max-width: 680px;
 }
 
 .lang a.active {
