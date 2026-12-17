@@ -391,7 +391,6 @@ h2 {
 
   .entry-date {
     margin-top: 0.125rem;
-    font-size: 0.84375rem;
   }
 
   .entry-desc {
@@ -403,7 +402,6 @@ h2 {
   }
 
   .rail-heading {
-    color: var(--text);
     font-size: 0.9375rem;
     font-weight: 600;
     margin-bottom: 0.5rem;
@@ -412,10 +410,6 @@ h2 {
   .cert-list li {
     flex-direction: column;
     gap: 0;
-  }
-
-  .cert-list li + li {
-    margin-top: 0.5rem;
   }
 
   .cert-list a[href] {
@@ -432,6 +426,20 @@ h2 {
 
   .site-footer {
     margin-top: 3rem;
+  }
+}
+
+/* Pantallas muy estrechas: el selector baja de línea, alineado con el nombre */
+@media (max-width: 359px) {
+  .header-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .lang {
+    margin-left: -0.8125rem;
+    margin-right: 0;
   }
 }
 
@@ -454,7 +462,7 @@ h2 {
     --muted: #525252;
     --border: #d4d4d4;
     --underline: #737373;
-    --rail: 9.25rem;
+    --rail: 9.75rem;
     --col-gap: 1.5rem;
   }
 
@@ -495,6 +503,7 @@ h2 {
   }
 
   .contact a {
+    display: inline;
     min-height: auto;
     padding: 0;
     text-decoration: none;
