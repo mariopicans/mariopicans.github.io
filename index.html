@@ -9,8 +9,8 @@
 
     <meta name="description" content="I’m a mathematician working as a Data Engineer at Minsait, with data from the energy sector. I’m also starting a PhD in Statistics at the University of Santiago de Compostela." />
     <meta name="author" content="Mario Picáns">
-    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
-    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0f0f">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fcfcfb">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111110">
     <meta property="og:title" content="Mario Picáns">
     <meta property="og:description" content="I’m a mathematician working as a Data Engineer at Minsait, with data from the energy sector. I’m also starting a PhD in Statistics at the University of Santiago de Compostela.">
     <meta property="og:type" content="website">
@@ -114,136 +114,142 @@
 
 
 <body>
-    <main class="container">
-
-        <nav class="lang" id="lang-switch">
-            <a href="/" data-lang="en">EN</a> |
-            <a href="/es/" data-lang="es">ES</a> |
-            <a href="/gl/" data-lang="gl">GL</a>
+  <div class="page">
+    <header class="site-header">
+      <div class="header-top">
+        <h1>Mario Picáns</h1>
+        <nav class="lang" id="lang-switch" aria-label="Language">
+          <a class="active" data-lang="en" lang="en" aria-current="page">EN</a>
+          <a href="/es/" data-lang="es" lang="es" hreflang="es">ES</a>
+          <a href="/gl/" data-lang="gl" lang="gl" hreflang="gl">GL</a>
         </nav>
+      </div>
+      <p class="intro">I’m a mathematician working as a Data Engineer at Minsait, with data from the energy sector. I’m also starting a PhD in Statistics at the University of Santiago de Compostela.</p>
+      <p class="contact">
+        <a id="email">hola (at) mariopicans.com</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/mariopicans" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
+    </header>
 
-        <header>
-            <h1>Mario Picáns</h1>
-            <p class="intro">I’m a mathematician working as a Data Engineer at Minsait, with data from the energy sector. I’m also starting a PhD in Statistics at the University of Santiago de Compostela.</p>
-            <p class="contact">
-                <a id="email">hola (at) mariopicans.com</a> ·
-                <a href="https://www.linkedin.com/in/mariopicans" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </p>
-        </header>
+    <main>
+      <section id="experience">
+        <h2>Experience</h2>
 
-        <section id="experience">
-            <h2>Experience</h2>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Data Engineer</h3>
+            <p class="org">Minsait</p>
+          </div>
+          <p class="entry-date"><time datetime="2026-09">Sep 2026</time> – Present</p>
+          <div class="entry-desc">
+            <p>I contribute to the development of a Databricks platform that calculates and validates environmental indicators from industrial telemetry, in a regulatory compliance context.</p>
+            <p>I translate requirements together with technical and functional teams, and work on data quality, traceability and governance. I designed a proof of concept for the client with Databricks Genie, making it possible to query data and create visualizations in natural language.</p>
+          </div>
+        </article>
 
-            <div class="item">
-                <h3>Data Engineer</h3>
-                <p class="meta">Minsait · September 2026 – Present</p>
-                <p>I contribute to the development of a Databricks platform that calculates and validates environmental indicators from industrial telemetry, in a regulatory compliance context.</p>
-                <p>I translate requirements together with technical and functional teams, and work on data quality, traceability and governance. I designed a proof of concept for the client with Databricks Genie, making it possible to query data and create visualizations in natural language.</p>
-            </div>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Data Integration Engineer &amp; BI Consultant</h3>
+            <p class="org">Minsait</p>
+          </div>
+          <p class="entry-date"><time datetime="2022-12">Dec 2022</time> – Present</p>
+          <div class="entry-desc">
+            <p>I worked on functional and technical definition, ETL development with Oracle Data Integrator and BI solutions for a large energy company, as well as validation and production support. Since September 2026 I have stayed on the project on an occasional basis.</p>
+          </div>
+        </article>
 
-            <div class="item">
-                <h3>Data Integration Engineer &amp; BI Consultant</h3>
-                <p class="meta">Minsait · December 2022 – Present</p>
-                <p>Functional and technical definition, ETL development with Oracle Data Integrator and BI solutions for a large energy company, including validation, performance tuning and production support. Since September 2026, on an occasional basis.</p>
-            </div>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Data Scientist · Research grant</h3>
+            <p class="org">Health Research Institute of Santiago de Compostela (IDIS)</p>
+          </div>
+          <p class="entry-date"><time datetime="2022-02">Feb</time> – <time datetime="2022-11">Nov 2022</time></p>
+          <div class="entry-desc">
+            <p>I analyzed clinical data in R, using generalized additive models (GAMs) and time series to forecast hospital occupancy and length of stay. Funded by a “Bolsa Explora” grant from the Galician Center for Mathematical Research and Technology (CITMAga).</p>
+          </div>
+        </article>
+      </section>
 
-            <div class="item">
-                <h3>Data Scientist · Research grant</h3>
-                <p class="meta">Health Research Institute of Santiago de Compostela (IDIS) · February 2022 – November 2022</p>
-                <p>Analysis of clinical data with R, using generalized additive models (GAMs) and time series to forecast hospital occupancy and length of stay. Funded by a “Bolsa Explora” grant from the Galician Center for Mathematical Research and Technology (CITMAga).</p>
-            </div>
-        </section>
+      <section id="education">
+        <h2>Education &amp; Research</h2>
 
-        <section id="skills" class="section">
-            <h2>Skills</h2>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>PhD in Statistics and Operations Research</h3>
+            <p class="org">University of Santiago de Compostela</p>
+          </div>
+          <p class="entry-date"><time datetime="2026">2026</time> – Present</p>
+          <div class="entry-desc">
+            <p>Doctoral researcher affiliated with the Galician Center for Mathematical Research and Technology (CITMAga) since October 2026.</p>
+          </div>
+        </article>
 
-            <div class="skills-block">
-                <h3>Data &amp; Business</h3>
-                <ul>
-                    <li>Requirements gathering and functional definition</li>
-                    <li>Data quality, traceability and governance</li>
-                    <li>Working directly with clients</li>
-                </ul>
-            </div>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>MSc in Statistical Techniques</h3>
+            <p class="org">University of Santiago de Compostela</p>
+          </div>
+          <p class="entry-date"><time datetime="2020">2020</time>–<time datetime="2022">2022</time></p>
+        </article>
 
-            <div class="skills-block">
-                <h3>Technology</h3>
-                <ul>
-                    <li>Databricks, PySpark and Python</li>
-                    <li>SQL and Oracle Data Integrator (ODI)</li>
-                </ul>
-            </div>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>BSc in Mathematics</h3>
+            <p class="org">University of Santiago de Compostela</p>
+          </div>
+          <p class="entry-date"><time datetime="2016">2016</time>–<time datetime="2020">2020</time></p>
+          <div class="entry-desc">
+            <p>Erasmus year at Maria Curie-Skłodowska University, Lublin, Poland (2018 – 2019).</p>
+          </div>
+        </article>
 
-            <div class="skills-block">
-                <h3>Statistics</h3>
-                <ul>
-                    <li>R</li>
-                    <li>Generalized additive models (GAMs) and time series</li>
-                    <li>Predictive modeling</li>
-                </ul>
-            </div>
+        <div class="certs-block">
+          <h3 class="rail-heading">Certifications</h3>
+          <ul class="cert-list">
+            <li>
+              <a href="https://learn.microsoft.com/es-es/users/picnsreymario-7268/credentials/fa81be8d695b1ead" target="_blank" rel="noopener noreferrer">Azure Data Fundamentals (DP-900)<span class="sr-only"> — verify credential at Microsoft</span></a>
+              <span class="cert-issuer">Microsoft</span>
+            </li>
+            <li>
+              <a href="https://learn.microsoft.com/api/credentials/share/es-es/MarioPicansRey-8104/B93E2DF1BD1963BE?sharingId=2113318B680E908C" target="_blank" rel="noopener noreferrer">Azure AI Fundamentals (AI-900)<span class="sr-only"> — verify credential at Microsoft</span></a>
+              <span class="cert-issuer">Microsoft</span>
+            </li>
+            <li>
+              <a href="https://www.credly.com/badges/8a7812a7-3853-4720-9efd-2aa86b88c3a1/public_url" target="_blank" rel="noopener noreferrer">AWS Certified Cloud Practitioner<span class="sr-only"> — verify credential at Amazon Web Services</span></a>
+              <span class="cert-issuer">Amazon Web Services</span>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-            <div class="skills-block">
-                <h3>Languages</h3>
-                <ul>
-                    <li>Spanish and Galician (native)</li>
-                    <li>English (B2 First)</li>
-                </ul>
-            </div>
-        </section>
+      <section id="skills">
+        <h2>Skills</h2>
 
-        <section id="education" class="section">
-            <h2>Education &amp; Research</h2>
-
-            <div class="edu-block">
-                <h3>PhD in Statistics and Operations Research</h3>
-                <p class="meta">University of Santiago de Compostela · 2026 – Present</p>
-                <p>Doctoral researcher affiliated with the Galician Center for Mathematical Research and Technology (CITMAga) since October 2026.</p>
-            </div>
-
-            <div class="edu-block">
-                <h3>MSc in Statistical Techniques</h3>
-                <p class="meta">University of Santiago de Compostela · 2020 – 2022</p>
-            </div>
-
-            <div class="edu-block">
-                <h3>BSc in Mathematics</h3>
-                <p class="meta">University of Santiago de Compostela · 2016 – 2020</p>
-                <p>Erasmus year at Maria Curie-Skłodowska University, Lublin, Poland (2018 – 2019).</p>
-            </div>
-
-            <div class="edu-block">
-                <h3>Certifications</h3>
-                <ul class="certifications">
-                    <li>
-                        <strong>Azure Data Fundamentals (DP-900)</strong>
-                        <span class="cert-meta">Microsoft</span>
-                        <a href="https://learn.microsoft.com/es-es/users/picnsreymario-7268/credentials/fa81be8d695b1ead"
-                            target="_blank" rel="noopener noreferrer">(verify)</a>
-                    </li>
-                    <li>
-                        <strong>Azure AI Fundamentals (AI-900)</strong>
-                        <span class="cert-meta">Microsoft</span>
-                        <a href="https://learn.microsoft.com/api/credentials/share/es-es/MarioPicansRey-8104/B93E2DF1BD1963BE?sharingId=2113318B680E908C"
-                            target="_blank" rel="noopener noreferrer">(verify)</a>
-                    </li>
-                    <li>
-                        <strong>AWS Certified Cloud Practitioner</strong>
-                        <span class="cert-meta">Amazon Web Services</span>
-                        <a href="https://www.credly.com/badges/8a7812a7-3853-4720-9efd-2aa86b88c3a1/public_url"
-                            target="_blank" rel="noopener noreferrer">(verify)</a>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
+        <dl class="skills-list">
+          <div class="skill-row">
+            <dt>Technology</dt>
+            <dd>Databricks, PySpark, Python, SQL and Oracle Data Integrator (ODI)</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Statistics</dt>
+            <dd>R, generalized additive models (GAMs), time series and predictive modeling</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Languages</dt>
+            <dd>Spanish and Galician (native), English (B2 First)</dd>
+          </div>
+        </dl>
+      </section>
     </main>
+
     <footer class="site-footer">
-        © 2026 · Mario Picáns · Galicia
+      <span>Mario Picáns · Galicia</span>
+      <span>© 2026</span>
     </footer>
+  </div>
 
-    <script src="/main.js"></script>
-
+  <script src="/main.js"></script>
 </body>
 
 </html>
