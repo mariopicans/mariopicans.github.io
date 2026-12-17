@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Mario Picáns Rey | Data Engineer</title>
-    <meta name="description" content="Data Engineer no sector enerxético, centrado en requisitos, calidade e goberno dos datos. Matemático e doutorando en Estatística." />
+    <meta name="description" content="Son matemático e traballo de Data Engineer en Minsait, con datos do sector enerxético. Tamén estou a comezar un doutoramento en Estatística na Universidade de Santiago de Compostela." />
     <meta name="author" content="Mario Picáns">
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0f0f">
     <meta property="og:title" content="Mario Picáns">
-    <meta property="og:description" content="Data Engineer no sector enerxético, centrado en requisitos, calidade e goberno dos datos. Matemático e doutorando en Estatística.">
+    <meta property="og:description" content="Son matemático e traballo de Data Engineer en Minsait, con datos do sector enerxético. Tamén estou a comezar un doutoramento en Estatística na Universidade de Santiago de Compostela.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mariopicans.com/gl/">
     <meta property="og:image" content="https://mariopicans.com/og-image.png">
@@ -32,10 +32,77 @@
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Mario Picáns Rey",
-  "alternateName": "Mario Picáns",
-  "url": "https://mariopicans.com/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mariopicans.com/#website",
+      "name": "Mario Picáns Rey",
+      "alternateName": "Mario Picáns",
+      "url": "https://mariopicans.com/",
+      "inLanguage": [
+        "en",
+        "es",
+        "gl"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://mariopicans.com/gl/#page",
+      "url": "https://mariopicans.com/gl/",
+      "name": "Mario Picáns Rey | Data Engineer",
+      "inLanguage": "gl",
+      "isPartOf": {
+        "@id": "https://mariopicans.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://mariopicans.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mariopicans.com/#person",
+      "name": "Mario Picáns Rey",
+      "alternateName": "Mario Picáns",
+      "url": "https://mariopicans.com/",
+      "description": "Son matemático e traballo de Data Engineer en Minsait, con datos do sector enerxético. Tamén estou a comezar un doutoramento en Estatística na Universidade de Santiago de Compostela.",
+      "jobTitle": "Data Engineer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Minsait"
+      },
+      "affiliation": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidade de Santiago de Compostela"
+        },
+        {
+          "@type": "ResearchOrganization",
+          "name": "CITMAga",
+          "url": "https://citmaga.gal/"
+        }
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidade de Santiago de Compostela"
+      },
+      "knowsLanguage": [
+        "gl",
+        "es",
+        "en"
+      ],
+      "knowsAbout": [
+        "Databricks",
+        "PySpark",
+        "SQL",
+        "Python",
+        "Oracle Data Integrator",
+        "R"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/mariopicans"
+      ]
+    }
+  ]
 }
 </script>
 
@@ -44,32 +111,20 @@
 <body>
     <main class="container">
 
-        <div class="header-links">
-            <a href="https://www.linkedin.com/in/mariopicans" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                <img src="/icons/linkedin.svg" alt="LinkedIn">
-            </a>
-        </div>
-
         <nav class="lang" id="lang-switch">
             <a href="/" data-lang="en">EN</a> |
             <a href="/es/" data-lang="es">ES</a> |
             <a href="/gl/" data-lang="gl">GL</a>
         </nav>
 
-
         <header>
             <h1>Mario Picáns</h1>
-            <p class="subtitle">Data Engineer</p>
-            <p class="tagline">Calidade e goberno dos datos · Sector enerxético</p>
+            <p class="intro">Son matemático e traballo de Data Engineer en Minsait, con datos do sector enerxético. Tamén estou a comezar un doutoramento en Estatística na Universidade de Santiago de Compostela.</p>
+            <p class="contact">
+                <a id="email">hola (arroba) mariopicans.com</a> ·
+                <a href="https://www.linkedin.com/in/mariopicans" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </p>
         </header>
-
-        <section id="profile">
-            <h2>Perfil</h2>
-
-            <p>Fago de ponte entre os equipos de negocio e os técnicos: converto requisitos funcionais e normativos en solucións de datos fiables e con trazabilidade. Desde 2022 traballo en Minsait, en proxectos do sector enerxético.</p>
-
-            <p>Son matemático, teño un máster en Técnicas Estatísticas e compaxino o traballo cun doutoramento en Estatística e Investigación Operativa na Universidade de Santiago de Compostela (USC).</p>
-        </section>
 
         <section id="experience">
             <h2>Experiencia</h2>
@@ -175,23 +230,6 @@
                     </li>
                 </ul>
             </div>
-        </section>
-
-        <section id="contact" class="section">
-            <h2>Contacto</h2>
-
-            <ul class="contact-list">
-                <li>
-                    <span>Correo electrónico:</span>
-                    <a id="email"></a>
-                </li>
-                <li>
-                    <span>LinkedIn:</span>
-                    <a href="https://www.linkedin.com/in/mariopicans" target="_blank" rel="noopener noreferrer">
-                        linkedin.com/in/mariopicans
-                    </a>
-                </li>
-            </ul>
         </section>
 
     </main>
